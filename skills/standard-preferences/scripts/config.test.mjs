@@ -431,7 +431,9 @@ test('a concurrent project switch cannot redirect an in-flight save or its Git p
     second = path.join(dir, 'second');
   await fs.mkdir(second);
   execFileSync('git', ['init', '-q', second]);
-  const file = path.join(project, '.standard-is-all-you-need', 'config.local.json');
+  // Match the server's canonical path even when TEMP uses a Windows short name or alias.
+  const projectRoot = await fs.realpath(project);
+  const file = path.join(projectRoot, '.standard-is-all-you-need', 'config.local.json');
   await fs.mkdir(path.dirname(file));
   await fs.writeFile(file, JSON.stringify(empty()));
   const revision = (await readLayer(file)).revision;
@@ -459,7 +461,7 @@ test('a concurrent project switch cannot redirect an in-flight save or its Git p
       method: 'POST',
       body: JSON.stringify({
         scope: 'project',
-        projectRoot: await fs.realpath(project),
+        projectRoot,
         expectedRevision: revision,
         data: { schemaVersion: 1, appearance: { theme: 'dark' } },
       }),
@@ -485,7 +487,7 @@ test('a concurrent project switch cannot redirect an in-flight save or its Git p
     const saved = await pending;
     assert.equal(saved.status, 200);
     const result = await saved.json();
-    assert.equal(result.projectRoot, await fs.realpath(project));
+    assert.equal(result.projectRoot, projectRoot);
     assert.equal((await readLayer(file)).data.appearance.theme, 'dark');
     assert.equal(
       execFileSync(
