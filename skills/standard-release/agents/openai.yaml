@@ -1,0 +1,6 @@
+interface:
+  display_name: "发布与交付"
+  short_description: "核对交付物与恢复条件，按授权执行发布或回滚并核验实际结果"
+  default_prompt: "用 $standard-release 核对交付物和恢复条件，只执行本次授权的操作并报告生效范围。"
+policy:
+  allow_implicit_invocation: true

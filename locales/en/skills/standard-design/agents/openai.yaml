@@ -1,0 +1,6 @@
+interface:
+  display_name: "Interface design"
+  short_description: "Design screens, layout boundaries, and interactive states"
+  default_prompt: "Use $standard-design to specify this screen's layout and interaction states within the project's visual direction."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "界面验收"
+  short_description: "按项目规范逐页实测控件状态和交互，报告遗漏并复验修复结果"
+  default_prompt: "用 $standard-ui-audit 按项目约定逐页检查控件状态和关键交互，报告实际证据、缺陷与未覆盖项。"
+policy:
+  allow_implicit_invocation: true

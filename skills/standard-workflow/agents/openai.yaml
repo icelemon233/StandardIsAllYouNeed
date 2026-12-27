@@ -1,0 +1,6 @@
+interface:
+  display_name: "开发流程"
+  short_description: "按任务范围选择开发阶段，串联需求、设计、实现、验收和交付"
+  default_prompt: "用 $standard-workflow 根据项目现状完成这项开发任务，按目标验证结果并说明未覆盖范围。"
+policy:
+  allow_implicit_invocation: true

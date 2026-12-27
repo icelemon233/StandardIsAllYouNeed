@@ -1,0 +1,11 @@
+.local/
+.standard-is-all-you-need/
+.uni-your-app/
+.uni-elegant-engineering/
+work/
+outputs/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

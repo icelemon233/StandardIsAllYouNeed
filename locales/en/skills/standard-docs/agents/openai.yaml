@@ -1,0 +1,6 @@
+interface:
+  display_name: "Product documentation"
+  short_description: "Write and check user guides, API docs, and project READMEs"
+  default_prompt: "Use $standard-docs to verify the current entry points and update usage and validation instructions."
+policy:
+  allow_implicit_invocation: true

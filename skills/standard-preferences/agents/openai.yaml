@@ -1,0 +1,6 @@
+interface:
+  display_name: "设计偏好"
+  short_description: "核对项目与个人设计偏好的实际来源，按需编辑并验证生效值"
+  default_prompt: "用 $standard-preferences 核对当前项目的设计偏好及来源，仅在我要求时保存更改。"
+policy:
+  allow_implicit_invocation: true

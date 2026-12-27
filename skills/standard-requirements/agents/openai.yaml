@@ -1,0 +1,6 @@
+interface:
+  display_name: "需求与验收条件"
+  short_description: "梳理用户目标、改动边界和关键场景，形成能直接验证的验收条件"
+  default_prompt: "用 $standard-requirements 梳理当前需求，说明适用范围、关键场景和验收条件。"
+policy:
+  allow_implicit_invocation: true

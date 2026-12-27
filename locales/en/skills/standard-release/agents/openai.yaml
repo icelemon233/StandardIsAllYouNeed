@@ -1,0 +1,6 @@
+interface:
+  display_name: "Release and Delivery"
+  short_description: "Verify artifacts, rollout, and recovery within scope"
+  default_prompt: "Use $standard-release to check the artifact and recovery path, perform only authorized actions, and verify the outcome."
+policy:
+  allow_implicit_invocation: true

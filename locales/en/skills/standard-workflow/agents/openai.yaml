@@ -1,0 +1,6 @@
+interface:
+  display_name: "Development workflow"
+  short_description: "Select stages and carry acceptance criteria through delivery"
+  default_prompt: "Use $standard-workflow to deliver this change, verify the intended behavior, and report coverage gaps."
+policy:
+  allow_implicit_invocation: true

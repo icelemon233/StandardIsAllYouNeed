@@ -1,0 +1,6 @@
+interface:
+  display_name: "Architecture and Technical Design"
+  short_description: "Compare approaches and define contracts and rollout order"
+  default_prompt: "Use $standard-architecture to recommend a technical approach, explain tradeoffs, and sequence verifiable changes."
+policy:
+  allow_implicit_invocation: true

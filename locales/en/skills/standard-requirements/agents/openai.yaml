@@ -1,0 +1,6 @@
+interface:
+  display_name: "Requirements and Acceptance Criteria"
+  short_description: "Clarify scope and define observable acceptance criteria"
+  default_prompt: "Use $standard-requirements to clarify this request, its scope, and the key scenarios and acceptance criteria."
+policy:
+  allow_implicit_invocation: true

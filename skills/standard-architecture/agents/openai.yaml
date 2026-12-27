@@ -1,0 +1,6 @@
+interface:
+  display_name: "架构与技术方案"
+  short_description: "跟踪实际数据流，比较技术方案，明确接口边界、风险与实施顺序"
+  default_prompt: "用 $standard-architecture 分析这项改动的技术方案，给出选择依据、依赖顺序和验证方法。"
+policy:
+  allow_implicit_invocation: true

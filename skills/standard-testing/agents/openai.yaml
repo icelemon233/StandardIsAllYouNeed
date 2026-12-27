@@ -1,0 +1,6 @@
+interface:
+  display_name: "测试与回归"
+  short_description: "按变更风险设计反例和回归测试，核对实际构建与验收证据"
+  default_prompt: "用 $standard-testing 验证这次改动，覆盖关键失败路径并说明证据范围。"
+policy:
+  allow_implicit_invocation: true

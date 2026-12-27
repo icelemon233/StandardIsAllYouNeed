@@ -1,0 +1,6 @@
+interface:
+  display_name: "UI Audit"
+  short_description: "Audit pages, control states, interactions, and retests"
+  default_prompt: "Use $standard-ui-audit to check control states and key interactions page by page against project criteria and report evidence, defects, and gaps."
+policy:
+  allow_implicit_invocation: true

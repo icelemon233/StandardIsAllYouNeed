@@ -1,0 +1,6 @@
+interface:
+  display_name: "Testing and regression"
+  short_description: "Design regression cases and verify the tested build and coverage"
+  default_prompt: "Use $standard-testing to verify this change, exercise relevant failures, and report coverage."
+policy:
+  allow_implicit_invocation: true

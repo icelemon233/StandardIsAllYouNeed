@@ -1,6 +1,0 @@
-interface:
-  display_name: "UniYourApp"
-  short_description: "Application engineering, UI guidance, and private preferences"
-  default_prompt: "Use $uni-your-app for this application task, following project conventions and existing preferences. Load only relevant guidance."
-policy:
-  allow_implicit_invocation: true
